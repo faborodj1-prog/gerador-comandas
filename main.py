@@ -460,11 +460,12 @@ def aplicar_mascara(documento, tipo):
 
 
 # ── Presets para QR imagem standalone ───────────────────────────
+# Ordem (melhor → pior) espelhando o modal de Gerar PDF
 QR_IMG_PRESETS = {
-    "baixa":  {"px": 400,  "label": "Baixa (400 px)",   "lote_max": 500},
-    "media":  {"px": 800,  "label": "Média (800 px)",   "lote_max": 300},
-    "alta":   {"px": 1200, "label": "Alta (1200 px)",   "lote_max": 150},
     "maxima": {"px": 2000, "label": "Máxima (2000 px)", "lote_max": 80},
+    "alta":   {"px": 1200, "label": "Alta (1200 px)",   "lote_max": 150},
+    "media":  {"px": 800,  "label": "Média (800 px)",   "lote_max": 300},
+    "baixa":  {"px": 400,  "label": "Baixa (400 px)",   "lote_max": 500},
 }
 
 @app.get("/qr-img-presets")
